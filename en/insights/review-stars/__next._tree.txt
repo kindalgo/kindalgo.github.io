@@ -1,6 +1,6 @@
 :HL["/_next/static/chunks/15eces53l6u2s.css","style"]
-:HL["/_next/static/chunks/3ggc1hv_r5cs9.css","style"]
+:HL["/_next/static/chunks/06zwnmjpaidmb.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400..800&family=Sora:wght@400;500;600;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"en/insights/review-stars","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"LSGFS0MWCqthH7yI2mYKZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"espxjsceAvU3-43Mhv620","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
