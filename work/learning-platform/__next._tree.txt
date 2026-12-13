@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/1-7ceyhwudrrj.css","style"]
+:HL["/_next/static/chunks/164ss701n7sl9.css","style"]
 :HL["/_next/static/chunks/2_ww0hwmqw2sq.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400..800&family=Sora:wght@400;500;600;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"work/learning-platform","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"FP9pW6DQ8WrPy1wPfYR0_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"wL3O2zehcXpoBGp1c_7C7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
