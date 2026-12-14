@@ -1,9 +1,9 @@
 :HL["/_next/static/chunks/2wgcuhn8gdfi3.css","style"]
 :HL["/_next/static/chunks/2srrnodnq9raf.css","style"]
-:HL["/_next/static/chunks/3ndzv3g3p3idz.css","style"]
+:HL["/_next/static/chunks/1wwsucd3wbri-.css","style"]
 :HL["/_next/static/chunks/2cusvj528gt_q.css","style"]
 :HL["/_next/static/chunks/1l81_444vi_36.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400..800&family=Sora:wght@400;500;600;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"en/portfolio/membership-reader","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"1TagZnuwvJq3zIWjOu_Z1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"AwGxy5oY_juVlOEeCtoeO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
