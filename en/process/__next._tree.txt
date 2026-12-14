@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/2o-5caaqu966y.css","style"]
+:HL["/_next/static/chunks/2jf7t0m-06j7y.css","style"]
 :HL["/_next/static/chunks/2eemitwa16co0.css","style"]
 :HL["/_next/static/chunks/3lv25wvd5jrx8.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400..800&family=Sora:wght@400;500;600;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"en/process","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"TFaTOtJd9Tlb_SVqwwFgU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"6y0IhLndKghq8Cb67Hx7U","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
