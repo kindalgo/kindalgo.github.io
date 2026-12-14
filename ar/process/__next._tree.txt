@@ -1,9 +1,9 @@
 :HL["/_next/static/chunks/15qlgat-_x04c.css","style"]
 :HL["/_next/static/chunks/2srrnodnq9raf.css","style"]
-:HL["/_next/static/chunks/3ptkw4qtug4rt.css","style"]
-:HL["/_next/static/chunks/0tgzus1d9mg7q.css","style"]
+:HL["/_next/static/chunks/3-_xb5aa5o5ux.css","style"]
+:HL["/_next/static/chunks/1zq4az5qdfgu4.css","style"]
 :HL["/_next/static/chunks/11d9p-4cd8wlr.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400..800&family=Sora:wght@400;500;600;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"ar/process","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"Lu9vfrs_N5VICA2afQupF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"t0MihO0mR7DHNYJVjQTN3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
