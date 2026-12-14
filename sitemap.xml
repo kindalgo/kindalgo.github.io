@@ -1,182 +1,578 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://kindalgo.studio/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>1</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/services</loc>
+<loc>https://kindalgo.studio/ar</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/services</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/work</loc>
+<loc>https://kindalgo.studio/ar/services</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/reviews</loc>
+<loc>https://kindalgo.studio/en/portfolio</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/how-we-work</loc>
+<loc>https://kindalgo.studio/ar/portfolio</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/process</loc>
+<loc>https://kindalgo.studio/en/reviews</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/reviews" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/reviews" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/about</loc>
+<loc>https://kindalgo.studio/ar/reviews</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/reviews" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/reviews" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/team</loc>
+<loc>https://kindalgo.studio/en/how-we-work</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/how-we-work" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/how-we-work" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/faq</loc>
+<loc>https://kindalgo.studio/ar/how-we-work</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/how-we-work" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/how-we-work" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/insights</loc>
+<loc>https://kindalgo.studio/en/process</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/process" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/process" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/process</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/process" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/process" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/about</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/about" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/about" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/about</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/about" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/about" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/team</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/team" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/team" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/team</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/team" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/team" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/faq</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/faq" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/faq" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/faq</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/faq" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/faq" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/insights</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/contact</loc>
+<loc>https://kindalgo.studio/ar/insights</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/contact</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/contact" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/contact" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/privacy</loc>
+<loc>https://kindalgo.studio/ar/contact</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/contact" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/contact" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/terms</loc>
+<loc>https://kindalgo.studio/en/privacy</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/privacy" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/privacy" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/services/ux-ui-design</loc>
+<loc>https://kindalgo.studio/ar/privacy</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/privacy" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/privacy" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/terms</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/terms" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/terms" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/terms</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/terms" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/terms" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/services/ux-ui-design</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/ux-ui-design" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/ux-ui-design" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/services/design-systems</loc>
+<loc>https://kindalgo.studio/ar/services/ux-ui-design</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/ux-ui-design" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/ux-ui-design" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/services/development</loc>
+<loc>https://kindalgo.studio/en/services/design-systems</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/design-systems" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/design-systems" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/services/seo</loc>
+<loc>https://kindalgo.studio/ar/services/design-systems</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/design-systems" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/design-systems" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/services/ai-audit</loc>
+<loc>https://kindalgo.studio/en/services/development</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/development" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/development" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/services/support-maintenance</loc>
+<loc>https://kindalgo.studio/ar/services/development</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/development" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/development" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/work/home-store</loc>
+<loc>https://kindalgo.studio/en/services/seo</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/seo" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/seo" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/work/money-transfer</loc>
+<loc>https://kindalgo.studio/ar/services/seo</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/seo" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/seo" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/work/learning-platform</loc>
+<loc>https://kindalgo.studio/en/services/ai-audit</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/ai-audit" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/ai-audit" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/work/engineering-studio</loc>
+<loc>https://kindalgo.studio/ar/services/ai-audit</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/ai-audit" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/ai-audit" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/work/ai-booking-audit</loc>
+<loc>https://kindalgo.studio/en/services/support-maintenance</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/support-maintenance" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/support-maintenance" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/work/dental-clinic</loc>
+<loc>https://kindalgo.studio/ar/services/support-maintenance</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/services/support-maintenance" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/services/support-maintenance" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/work/ops-dashboard</loc>
+<loc>https://kindalgo.studio/en/portfolio/home-store</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/home-store" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/home-store" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/work/membership-reader</loc>
+<loc>https://kindalgo.studio/ar/portfolio/home-store</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/home-store" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/home-store" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/work/help-centre</loc>
+<loc>https://kindalgo.studio/en/portfolio/money-transfer</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/money-transfer" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/money-transfer" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/insights/redesign-or-fix</loc>
+<loc>https://kindalgo.studio/ar/portfolio/money-transfer</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/money-transfer" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/money-transfer" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/insights/app-project-scope</loc>
+<loc>https://kindalgo.studio/en/portfolio/learning-platform</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/learning-platform" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/learning-platform" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/insights/design-system</loc>
+<loc>https://kindalgo.studio/ar/portfolio/learning-platform</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/learning-platform" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/learning-platform" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/insights/service-page-mistakes</loc>
+<loc>https://kindalgo.studio/en/portfolio/engineering-studio</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/engineering-studio" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/engineering-studio" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/insights/measure-after-launch</loc>
+<loc>https://kindalgo.studio/ar/portfolio/engineering-studio</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/engineering-studio" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/engineering-studio" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/insights/review-stars</loc>
+<loc>https://kindalgo.studio/en/portfolio/ai-booking-audit</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/ai-booking-audit" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/ai-booking-audit" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/insights/ai-launch-checklist</loc>
+<loc>https://kindalgo.studio/ar/portfolio/ai-booking-audit</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/ai-booking-audit" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/ai-booking-audit" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://kindalgo.studio/insights/is-my-code-safe</loc>
+<loc>https://kindalgo.studio/en/portfolio/dental-clinic</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/dental-clinic" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/dental-clinic" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/portfolio/dental-clinic</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/dental-clinic" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/dental-clinic" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/portfolio/ops-dashboard</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/ops-dashboard" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/ops-dashboard" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/portfolio/ops-dashboard</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/ops-dashboard" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/ops-dashboard" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/portfolio/membership-reader</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/membership-reader" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/membership-reader" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/portfolio/membership-reader</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/membership-reader" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/membership-reader" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/portfolio/help-centre</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/help-centre" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/help-centre" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/portfolio/help-centre</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/portfolio/help-centre" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/portfolio/help-centre" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/insights/redesign-or-fix</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/redesign-or-fix" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/redesign-or-fix" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/insights/redesign-or-fix</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/redesign-or-fix" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/redesign-or-fix" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/insights/app-project-scope</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/app-project-scope" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/app-project-scope" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/insights/app-project-scope</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/app-project-scope" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/app-project-scope" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/insights/design-system</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/design-system" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/design-system" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/insights/design-system</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/design-system" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/design-system" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/insights/service-page-mistakes</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/service-page-mistakes" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/service-page-mistakes" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/insights/service-page-mistakes</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/service-page-mistakes" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/service-page-mistakes" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/insights/measure-after-launch</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/measure-after-launch" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/measure-after-launch" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/insights/measure-after-launch</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/measure-after-launch" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/measure-after-launch" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/insights/review-stars</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/review-stars" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/review-stars" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/insights/review-stars</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/review-stars" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/review-stars" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/insights/ai-launch-checklist</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/ai-launch-checklist" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/ai-launch-checklist" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/insights/ai-launch-checklist</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/ai-launch-checklist" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/ai-launch-checklist" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/en/insights/is-my-code-safe</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/is-my-code-safe" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/is-my-code-safe" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://kindalgo.studio/ar/insights/is-my-code-safe</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://kindalgo.studio/en/insights/is-my-code-safe" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://kindalgo.studio/ar/insights/is-my-code-safe" />
+<lastmod>2026-12-14T20:57:42.232Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
