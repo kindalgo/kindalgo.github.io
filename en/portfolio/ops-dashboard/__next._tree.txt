@@ -1,9 +1,9 @@
-:HL["/_next/static/chunks/15qlgat-_x04c.css","style"]
+:HL["/_next/static/chunks/2wgcuhn8gdfi3.css","style"]
 :HL["/_next/static/chunks/2srrnodnq9raf.css","style"]
-:HL["/_next/static/chunks/13ccyis0syist.css","style"]
-:HL["/_next/static/chunks/2obftwx24aknn.css","style"]
+:HL["/_next/static/chunks/3aqv_wna4abpr.css","style"]
+:HL["/_next/static/chunks/2cusvj528gt_q.css","style"]
 :HL["/_next/static/chunks/11d9p-4cd8wlr.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400..800&family=Sora:wght@400;500;600;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"en/portfolio/ops-dashboard","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"tqsF3Vj3lvv29OmHpoNMS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Ooj5aLDyfzGLyBFPssTFv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
