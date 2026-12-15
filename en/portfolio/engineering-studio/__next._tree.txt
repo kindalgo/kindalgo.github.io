@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/0bo3f1qmepndv.css","style"]
+:HL["/_next/static/chunks/05wu20rrn76s8.css","style"]
 :HL["/_next/static/chunks/2eemitwa16co0.css","style"]
 :HL["/_next/static/chunks/3lv25wvd5jrx8.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400..800&family=Sora:wght@400;500;600;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"en/portfolio/engineering-studio","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"-TCp_vAupdCUPNX02YDkd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"G7dgIj_4qaYa6KVVSWyTm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
