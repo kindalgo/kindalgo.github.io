@@ -4,4 +4,4 @@
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400..800&family=Sora:wght@400;500;600;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"services/design-systems","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"cn-T-6iSMmLrMD9COyllX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"71-P07xTmQpW5Pci5iG5p","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
